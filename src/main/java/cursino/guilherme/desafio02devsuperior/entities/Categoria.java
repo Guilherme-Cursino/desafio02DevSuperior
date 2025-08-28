@@ -2,6 +2,7 @@ package cursino.guilherme.desafio02devsuperior.entities;
 
 import jakarta.persistence.*;
 
+import java.util.ArrayList;
 import java.util.List;
 
 @Entity
@@ -13,15 +14,14 @@ public class Categoria {
     private Integer id;
     private String descricao;
     @OneToMany(mappedBy = "categoria")
-    private List<Atividade> atividades;
+    private List<Atividade> atividades =  new ArrayList<>();
 
     public Categoria() {
     }
 
-    public Categoria(Integer id, String descricao, List<Atividade> atividades) {
+    public Categoria(Integer id, String descricao) {
         this.id = id;
         this.descricao = descricao;
-        this.atividades = atividades;
     }
 
     public Integer getId() {
@@ -41,10 +41,6 @@ public class Categoria {
     }
 
     public List<Atividade> getAtividades() {
-        return atividades;
-    }
-
-    public void setAtividades(List<Atividade> atividades) {
-        this.atividades = atividades;
+        return List.copyOf(atividades);
     }
 }

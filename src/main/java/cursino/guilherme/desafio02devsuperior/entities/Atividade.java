@@ -2,6 +2,7 @@ package cursino.guilherme.desafio02devsuperior.entities;
 
 import jakarta.persistence.*;
 
+import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -20,7 +21,7 @@ public class Atividade {
     @JoinColumn(name = "categoria_id")
     private Categoria categoria;
     @OneToMany(mappedBy = "atividade")
-    private List<Bloco> blocos;
+    private List<Bloco> blocos = new ArrayList<>();
     @ManyToMany
     @JoinTable(name = "tb_atividade_participante",
             joinColumns = @JoinColumn(name = "atividade_id"),
@@ -80,11 +81,7 @@ public class Atividade {
     }
 
     public List<Bloco> getBlocos() {
-        return blocos;
-    }
-
-    public void setBlocos(List<Bloco> blocos) {
-        this.blocos = blocos;
+        return List.copyOf(blocos);
     }
 
     public Set<Participante> getParticipantes() {
