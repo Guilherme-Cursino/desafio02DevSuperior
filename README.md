@@ -1,5 +1,34 @@
 # Desafio proposto no treinamento Java Spring Professional da DevSuperior, referente ao módulo Modelo de Domínio e ORM, em que era necessário:
 
-## Criar um sistema de gerenciamento de participantes em eventos, usando Spring Boot com Java e banco de dados H2.
+## Criar um sistema de controle de informações de eventos (participantes, atividades, blocos, categorias).
 
-## O sistema deve permitir o cadastro de participantes (nome, e-mail) e atividades (nome, descrição, preço), que podem ter vários blocos de horários (dia, hora de início e fim). Também é necessário incluir categorias para as atividades.
+## Tecnologias Utilizadas
+
+* **Spring Boot:** Framework para desenvolvimento de aplicações Java.
+* **Maven:** Gerenciador de dependências.
+* **Java:** Linguagem de programação.
+* **H2 Database:** Banco de dados em memória para ambiente de testes.
+
+## Estrutura: 
+
+`Participante` possui os seguintes atributos:
+
+* `id`: Integer (Chave Primária)
+* `nome`: String
+* `email`: String
+
+`Atividade` possui os seguintes atributos:
+
+* `id`: Integer (Chave Primária)
+* `nome`: String
+* `descricao`: String
+* `preco`: Double
+
+`Bloco` possui os seguintes atributos:
+* `id`: Integer (Chave Primária)
+* `inicio`: Instant
+* `fim`: Instant
+
+`Categoria` possui os seguintes atributos:
+* `id`: Integer (Chave Primária)
+* `descricao`: String
