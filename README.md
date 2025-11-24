@@ -32,3 +32,7 @@
 `Categoria` possui os seguintes atributos:
 * `id`: Integer (Chave Primária)
 * `descricao`: String
+
+## Seeding de Dados
+
+O projeto realiza o *seed* de 2 categorias, 2 atividades, 3 blocos de horário e 4 participantes com dados significativos para testes.
