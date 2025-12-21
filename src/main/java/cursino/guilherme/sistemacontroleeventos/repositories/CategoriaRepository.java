@@ -1,6 +1,6 @@
-package cursino.guilherme.desafio02devsuperior.repositories;
+package cursino.guilherme.sistemacontroleeventos.repositories;
 
-import cursino.guilherme.desafio02devsuperior.entities.Categoria;
+import cursino.guilherme.sistemacontroleeventos.entities.Categoria;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

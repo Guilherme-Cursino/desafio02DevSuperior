@@ -1,4 +1,4 @@
-package cursino.guilherme.desafio02devsuperior.entities;
+package cursino.guilherme.sistemacontroleeventos.entities;
 
 import jakarta.persistence.*;
 

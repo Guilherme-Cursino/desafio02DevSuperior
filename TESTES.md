@@ -17,8 +17,8 @@ Este projeto possui 81 testes automatizados cobrindo entidades, repositórios e 
 - **Repositórios** (`repositories/*Test`): CRUD básico, consultas por ID/email, constraints (unicidade de email) e carregamento de relacionamentos.
 - **Integração** (`integration/*Test`): seed de dados via `import.sql`, contagem de registros, vínculos bidirecionais (categoria-atividade, atividade-bloco, atividade-participante, participante-atividade) e consistência temporal dos blocos.
 
-## Ambientes e perfis
-- **test**: padrão nos testes, H2 em memória (`jdbc:h2:mem:testdb`, usuário `sa`, senha em branco). As tabelas são recriadas a cada execução e populadas via `import.sql`.
+## Ambiente
+- H2 em memória (`jdbc:h2:mem:testdb`, usuário `sa`, senha em branco). As tabelas são recriadas a cada execução e populadas via `import.sql`.
 
 ## Dicas e troubleshooting
 - Falhas de LazyInitialization normalmente indicam falta de contexto transacional; os testes de integração já usam `@Transactional`.

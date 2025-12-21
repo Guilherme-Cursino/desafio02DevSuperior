@@ -1,13 +1,13 @@
-package cursino.guilherme.desafio02devsuperior.integration;
+package cursino.guilherme.sistemacontroleeventos.integration;
 
-import cursino.guilherme.desafio02devsuperior.entities.Atividade;
-import cursino.guilherme.desafio02devsuperior.entities.Bloco;
-import cursino.guilherme.desafio02devsuperior.entities.Categoria;
-import cursino.guilherme.desafio02devsuperior.entities.Participante;
-import cursino.guilherme.desafio02devsuperior.repositories.AtividadeRepository;
-import cursino.guilherme.desafio02devsuperior.repositories.BlocoRepository;
-import cursino.guilherme.desafio02devsuperior.repositories.CategoriaRepository;
-import cursino.guilherme.desafio02devsuperior.repositories.ParticipanteRepository;
+import cursino.guilherme.sistemacontroleeventos.entities.Atividade;
+import cursino.guilherme.sistemacontroleeventos.entities.Bloco;
+import cursino.guilherme.sistemacontroleeventos.entities.Categoria;
+import cursino.guilherme.sistemacontroleeventos.entities.Participante;
+import cursino.guilherme.sistemacontroleeventos.repositories.AtividadeRepository;
+import cursino.guilherme.sistemacontroleeventos.repositories.BlocoRepository;
+import cursino.guilherme.sistemacontroleeventos.repositories.CategoriaRepository;
+import cursino.guilherme.sistemacontroleeventos.repositories.ParticipanteRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

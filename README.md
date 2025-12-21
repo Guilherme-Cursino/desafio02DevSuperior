@@ -26,14 +26,14 @@ Aplicação Spring Boot para gerenciar eventos: categorias, atividades, blocos d
 ```
 src/
 ├── main/
-│   ├── java/cursino/guilherme/desafio02devsuperior/
-│   │   ├── Desafio02DevSuperiorApplication.java
+│   ├── java/cursino/guilherme/sistemacontroleeventos/
+│   │   ├── SistemaControleEventosApplication.java
 │   │   └── entities/
 │   └── resources/
 │       ├── application.properties
 │       └── import.sql
 └── test/
-	└── java/cursino/guilherme/desafio02devsuperior/
+	└── java/cursino/guilherme/sistemacontroleeventos/
 		├── entities/
 		├── repositories/
 		└── integration/
@@ -71,7 +71,7 @@ H2 Console (perfil default): `http://localhost:8080/h2-console`
 ## Testes
 - 81 testes cobrindo entidades, repositórios e integrações (seed e relacionamentos).
 - Profile `test` usa H2 em memória; tabelas recriadas a cada execução.
-- Guia detalhado: `TESTS.md`.
+- Guia detalhado: [`TESTES.md`](TESTES.md).
 
 ## Conceitos Aplicados
 - Modelagem de domínio com JPA/Hibernate

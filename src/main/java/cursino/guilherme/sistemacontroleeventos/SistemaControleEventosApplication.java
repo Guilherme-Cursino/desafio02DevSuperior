@@ -1,13 +1,13 @@
-package cursino.guilherme.desafio02devsuperior;
+package cursino.guilherme.sistemacontroleeventos;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Desafio02DevSuperiorApplication {
+public class SistemaControleEventosApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(Desafio02DevSuperiorApplication.class, args);
+        SpringApplication.run(SistemaControleEventosApplication.class, args);
     }
 
 }

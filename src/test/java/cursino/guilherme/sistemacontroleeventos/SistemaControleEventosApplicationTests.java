@@ -1,10 +1,10 @@
-package cursino.guilherme.desafio02devsuperior;
+package cursino.guilherme.sistemacontroleeventos;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class Desafio02DevSuperiorApplicationTests {
+class SistemaControleEventosApplicationTests {
 
     @Test
     void contextLoads() {

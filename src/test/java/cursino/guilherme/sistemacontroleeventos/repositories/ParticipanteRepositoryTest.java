@@ -1,6 +1,6 @@
-package cursino.guilherme.desafio02devsuperior.repositories;
+package cursino.guilherme.sistemacontroleeventos.repositories;
 
-import cursino.guilherme.desafio02devsuperior.entities.Participante;
+import cursino.guilherme.sistemacontroleeventos.entities.Participante;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;

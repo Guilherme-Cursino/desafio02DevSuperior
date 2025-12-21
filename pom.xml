@@ -10,10 +10,10 @@
         <relativePath /> <!-- lookup parent from repository -->
     </parent>
     <groupId>cursino.guilherme</groupId>
-    <artifactId>desafio02DevSuperior</artifactId>
+    <artifactId>sistema-controle-eventos</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>desafio02DevSuperior</name>
-    <description>desafio02DevSuperior</description>
+    <name>Sistema-ControleEventos</name>
+    <description>Sistema de Controle de Eventos</description>
     <url />
     <licenses>
         <license />

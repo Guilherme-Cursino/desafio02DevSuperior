@@ -1,6 +1,6 @@
-package cursino.guilherme.desafio02devsuperior.repositories;
+package cursino.guilherme.sistemacontroleeventos.repositories;
 
-import cursino.guilherme.desafio02devsuperior.entities.Categoria;
+import cursino.guilherme.sistemacontroleeventos.entities.Categoria;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;
@@ -70,7 +70,7 @@ class CategoriaRepositoryTest {
         Optional<Categoria> categoria = categoriaRepository.findById(1);
         assertTrue(categoria.isPresent());
 
-        List<cursino.guilherme.desafio02devsuperior.entities.Atividade> atividades = categoria.get().getAtividades();
+        List<cursino.guilherme.sistemacontroleeventos.entities.Atividade> atividades = categoria.get().getAtividades();
         assertNotNull(atividades);
         assertFalse(atividades.isEmpty());
     }
