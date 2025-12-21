@@ -1,4 +1,4 @@
-# Test Guide
+# Guia de Testes
 
 Este projeto possui 81 testes automatizados cobrindo entidades, repositórios e integrações. Todos usam H2 em memória com o profile `test` e não exigem dependências externas.
 
