@@ -9,13 +9,14 @@ Aplicação Spring Boot para gerenciar eventos: categorias, atividades, blocos d
 
 ## Tecnologias Utilizadas
 - Java 21 - Linguagem de programação
-- Spring Boot 3.5.x - Framework para desenvolvimento de aplicações Java
+- Spring Boot 3.5.5 - Framework para desenvolvimento de aplicações Java
 - H2 Database - Banco de dados em memória
 - Spring Data JPA - Framework para persistência de dados
 - Maven - Gerenciador de dependências e build
 - JUnit 5 - Framework de testes
 
 ## Modelo de Domínio
+![Modelo conceitual do sistema de eventos](src/main/resources/modelo_conceitual_sistema_evento.png)
 - `Categoria`: descrição; 1:N com `Atividade`.
 - `Atividade`: nome, descrição, preço; N:1 com `Categoria`; 1:N com `Bloco`; N:N com `Participante`.
 - `Bloco`: início/fim; vinculado a uma `Atividade`.
